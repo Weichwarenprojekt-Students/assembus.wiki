@@ -2,6 +2,7 @@
 
 * Unity 2019.4 LTS
 * JetBrains Rider (For CSharp development)
+* DrawIO (For charts and mock-ups)
 
 # Git-Workflow
 
