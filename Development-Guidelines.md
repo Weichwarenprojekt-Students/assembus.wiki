@@ -3,7 +3,7 @@
 * Unity 2019.4 LTS
 * JetBrains Rider (For CSharp development)
 
-# Workflow
+# Git-Workflow
 
 The main branch only holds working versions of the project. When implementing a new feature you start with a feature branch based on the main branch.
 
