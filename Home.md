@@ -1,1 +1,1 @@
-### [Development Guides](https://github.com/Weichwarenprojekt/Assembly-Management/Development-Guidelines)
+### [Development Guides](https://github.com/Weichwarenprojekt/Assembly-Management/wiki/Development-Guidelines)
