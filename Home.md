@@ -1,0 +1,1 @@
+### [Development Guides](https://github.com/Weichwarenprojekt/Assembly-Management/Development-Guidelines)
