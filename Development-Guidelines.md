@@ -22,7 +22,7 @@ body
 * body: an optional longer description
 
 # CSharp
-## Docstrings
+## Documentation
 
 In Rider, you can press **Ctrl + Q** on a variable/function in order to show the corresponding documentation.
 
@@ -48,6 +48,16 @@ Every data member should be documented in the following way:
 ///     This is the description of a data member
 /// </summary>
 public int dataMember;
+```
+
+### Other Code
+Normal code should be documented like that:
+```
+// This is a test variable
+int test = 1;
+
+// Increase the test variable
+test++;
 ```
 
 ## Naming Conventions
