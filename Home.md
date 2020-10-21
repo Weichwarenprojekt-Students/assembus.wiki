@@ -1,1 +1,1 @@
-### [Development Guides](https://github.com/Weichwarenprojekt/Assembly-Management/wiki/Development-Guidelines)
+### Our documentation can be found on [Confluence](https://weichwarenprojekt.atlassian.net/wiki/spaces/WEICHWAREN/overview).
